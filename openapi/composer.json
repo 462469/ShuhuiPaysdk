@@ -1,0 +1,24 @@
+{
+    "name": "shuhuipay/openapi-sdk",
+    "description": "ShuhuiPay OpenAPI 客户端 SDK：订单、退款、查询接口集成",
+    "type": "library",
+    "version": "1.0.0",
+    "license": "proprietary",
+    "require": {
+        "php": ">=8.2",
+        "ext-openssl": "*",
+        "ext-curl": "*",
+        "ext-json": "*",
+        "lpilp/guomi": "^2.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Shuhuipay\\OpenApi\\SDK\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "ShuhuiPay"
+        }
+    ]
+}

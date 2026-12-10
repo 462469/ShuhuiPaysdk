@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+__MACOSX/
+
+# 私钥（绝不能提交）
+keys/*.pem
+keys/*.txt
+*.pem
+*.key
