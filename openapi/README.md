@@ -14,13 +14,13 @@ SDK 源码位于 `openapi/src/`，命名空间为 `Shuhuipay\OpenApi\SDK\`，遵
 
 ### 方式一：内置 PSR-4 加载器（当前环境默认）
 
-当前环境未安装 composer，通过位于 `WWW/vendor/autoload.php` 的内置 PSR-4 自动加载器引入，将 `Shuhuipay\OpenApi\SDK\` 映射到 `openapi/src/`：
+当前环境未安装 composer，通过位于 `openapi/vendor/autoload.php` 的内置 PSR-4 自动加载器引入，将 `Shuhuipay\OpenApi\SDK\` 映射到 `openapi/src/`：
 
 ```php
-require __DIR__ . '/../../../vendor/autoload.php';
+require __DIR__ . '/../vendor/autoload.php';
 ```
 
-> `examples/` 下的示例脚本已默认使用该方式（由 `examples/` 上三级指向 `WWW/vendor/autoload.php`），无需额外配置。
+> `examples/` 下的示例脚本已默认使用该方式（由 `examples/` 下直接 require `openapi/vendor/autoload.php`），无需额外配置。
 
 ### 方式二：composer（标准项目）
 
@@ -257,8 +257,7 @@ openapi/
 ├── README.md
 ├── index.php                  # SDK 引入测试页
 ├── keys/
-│   ├── private_key.pem        # PEM 格式私钥（带头尾）
-│   └── private_key.txt        # 纯 Base64 私钥（无头尾）
+│   └── README.md              # 私钥放置说明（请放置你自己的密钥）
 ├── src/
 │   ├── Configuration.php      # 配置类
 │   ├── ApiException.php       # 异常类
